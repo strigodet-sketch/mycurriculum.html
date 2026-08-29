@@ -2,61 +2,61 @@
 2
 <html lang="fr">
 3
-<head>
+ 
 4
-<meta charset="utf-8">
+<head>
 5
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
 6
- 
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 7
-<title>Serge PENALVA | Infrastructure & Network Manager</title>
+ 
 8
- 
+<title>Serge PENALVA | Infrastructure & Network Manager</title>
 9
-<style>
+ 
 10
-body{
+<style>
 11
-margin:0;
+ 
 12
-font-family:Segoe UI, Arial, sans-serif;
+:root{
 13
-background:#f5f7fa;
+--primary:#003366;
 14
-color:#333;
+--secondary:#0078D4;
 15
-}
+--light:#f4f7fb;
 16
- 
+--text:#333;
 17
-header{
+--white:#ffffff;
 18
-background:#003366;
+}
 19
-color:white;
+ 
 20
-text-align:center;
+*{
 21
-padding:40px;
-22
-}
-23
- 
-24
-header h1{
-25
 margin:0;
-26
-font-size:38px;
-27
+22
+padding:0;
+23
+box-sizing:border-box;
+24
 }
-28
+25
  
+26
+body{
+27
+font-family:'Segoe UI',sans-serif;
+28
+background:var(--light);
 29
-header p{
+color:var(--text);
 30
-font-size:18px;
+line-height:1.6;
 31
 }
 32
@@ -64,300 +64,566 @@ font-size:18px;
 33
 .container{
 34
-width:90%;
+max-width:1200px;
 35
-max-width:1100px;
-36
 margin:auto;
+36
+}
 37
-padding:20px;
+ 
 38
-}
+header{
 39
- 
+background:linear-gradient(135deg,var(--primary),var(--secondary));
 40
-.card{
+color:white;
 41
-background:white;
+padding:50px;
 42
-padding:25px;
+}
 43
-margin:20px 0;
+ 
 44
-border-radius:12px;
+.header-content{
 45
-box-shadow:0 2px 8px rgba(0,0,0,0.1);
+display:flex;
 46
-}
+align-items:center;
 47
- 
+gap:30px;
 48
-h2{
+}
 49
-color:#003366;
+ 
 50
-}
+.photo{
 51
- 
+width:140px;
 52
-ul{
+height:140px;
 53
-line-height:1.8;
+border-radius:50%;
 54
-}
+border:4px solid white;
 55
- 
+object-fit:cover;
 56
-.skill{
+}
 57
-background:#0078D4;
+ 
 58
-color:white;
+h1{
 59
-display:inline-block;
+font-size:42px;
 60
-padding:8px 12px;
+}
 61
-margin:5px;
+ 
 62
-border-radius:20px;
+.job-title{
 63
-}
+font-size:22px;
 64
- 
+margin-top:5px;
 65
-.contact{
+}
 66
-text-align:center;
+ 
 67
-margin-top:20px;
+.contact{
 68
-}
+margin-top:15px;
 69
- 
-70
-button{
-71
-padding:12px 25px;
-72
-background:#0078D4;
-73
-color:white;
-74
-border:none;
-75
-border-radius:6px;
-76
-cursor:pointer;
-77
 }
-78
+70
  
+71
+.contact span{
+72
+display:inline-block;
+73
+margin-right:20px;
+74
+}
+75
+ 
+76
+.main{
+77
+display:grid;
+78
+grid-template-columns:320px 1fr;
 79
-button:hover{
+gap:25px;
 80
-background:#005a9e;
+padding:25px;
 81
 }
 82
  
 83
-footer{
+.card{
 84
-background:#222;
+background:white;
 85
-color:white;
+padding:25px;
 86
-text-align:center;
+border-radius:15px;
 87
-padding:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
 88
-margin-top:30px;
+margin-bottom:20px;
 89
 }
 90
-</style>
+ 
 91
-</head>
+.card h2{
 92
- 
+color:var(--primary);
 93
-<body>
+margin-bottom:15px;
 94
- 
+border-bottom:3px solid var(--secondary);
 95
-<header>
+padding-bottom:10px;
 96
-<h1>Serge PENALVA</h1>
+}
 97
-<p>Infrastructure & Network Manager</p>
+ 
 98
-<p>Paris | France</p>
+.skill{
 99
-</header>
+display:inline-block;
 100
- 
+background:var(--secondary);
 101
-<div class="container">
+color:white;
 102
- 
+padding:8px 12px;
 103
-<div class="card">
+border-radius:25px;
 104
-<h2>Profil</h2>
+margin:4px;
 105
-<p>
+font-size:14px;
 106
-Professionnel expérimenté dans l'ingénierie et la production de services IT.
+}
 107
-Expertise en réseaux, infrastructures critiques, télécommunications,
+ 
 108
-exploitation, transformation digitale et management d'équipes techniques.
+.experience{
 109
-Capacités reconnues dans le pilotage de projets complexes et la gestion
+margin-bottom:25px;
 110
-d'environnements à haute disponibilité.
+}
 111
-</p>
+ 
 112
-</div>
+.experience h3{
 113
- 
+color:var(--primary);
 114
-<div class="card">
+}
 115
-<h2>Compétences</h2>
+ 
 116
- 
+.company{
 117
-<span class="skill">Network Engineering</span>
+font-style:italic;
 118
-<span class="skill">Infrastructure Design</span>
+color:#666;
 119
-<span class="skill">Cisco</span>
+margin-bottom:10px;
 120
-<span class="skill">Nokia</span>
+}
 121
-<span class="skill">Datacenter</span>
-122
-<span class="skill">Cloud</span>
-123
-<span class="skill">Azure</span>
-124
-<span class="skill">Cybersecurity</span>
-125
-<span class="skill">IT Operations</span>
-126
-<span class="skill">Leadership</span>
-127
-<span class="skill">Project Management</span>
-128
-<span class="skill">Service Delivery</span>
-129
-</div>
-130
  
+122
+ul{
+123
+padding-left:20px;
+124
+}
+125
+ 
+126
+footer{
+127
+background:#222;
+128
+color:white;
+129
+text-align:center;
+130
+padding:20px;
 131
-<div class="card">
+margin-top:20px;
 132
-<h2>Expérience</h2>
+}
 133
  
 134
-<h3>Responsable Infrastructure & Réseaux</h3>
+.btn{
 135
- 
+display:inline-block;
 136
-<ul>
+background:var(--secondary);
 137
-<li>Pilotage des infrastructures IT et télécoms.</li>
+color:white;
 138
-<li>Gestion des équipes techniques et prestataires.</li>
+padding:12px 20px;
 139
-<li>Architecture et évolution des réseaux d'entreprise.</li>
+text-decoration:none;
 140
-<li>Gestion des incidents majeurs et continuité de service.</li>
+border-radius:8px;
 141
-<li>Participation aux projets de transformation numérique.</li>
+margin-top:10px;
 142
-</ul>
+}
 143
-</div>
-144
  
+144
+.btn:hover{
 145
-<div class="card">
+background:#005fa3;
 146
-<h2>Certifications & Technologies</h2>
+}
 147
  
 148
-<ul>
+@media(max-width:768px){
 149
-<li>Réseaux IP/MPLS</li>
+ 
 150
-<li>Architecture WAN/LAN</li>
+.header-content{
 151
-<li>Datacenters</li>
+flex-direction:column;
 152
-<li>Virtualisation</li>
+text-align:center;
 153
-<li>Microsoft Azure</li>
+}
 154
-<li>Supervision & Exploitation</li>
+ 
 155
-<li>Cybersécurité</li>
+.main{
 156
-</ul>
+grid-template-columns:1fr;
 157
-</div>
+}
 158
  
 159
-<div class="card">
+}
 160
-<h2>Objectif</h2>
-161
  
+161
+</style>
 162
-<p>
+ 
 163
-Recherche d'opportunités comme Infrastructure Manager,
+</head>
 164
-Network Manager, IT Operations Manager ou Asset Infrastructure Design Manager
+ 
 165
-en France, Suisse ou Arabie Saoudite.
+<body>
 166
-</p>
+ 
 167
-</div>
+<header>
 168
  
 169
-<div class="contact">
+<div class="container header-content">
 170
-<button onclick="window.location.href='mailto:votre.email@domaine.com'">
+ 
 171
-Me contacter
+photo.jpg
 172
-</button>
+ 
 173
-</div>
+<div>
 174
  
 175
-</div>
+<h1>Serge PENALVA</h1>
 176
  
 177
-<footer>
+<div class="job-title">
 178
-© 2026 Serge PENALVA
+Infrastructure & Network Manager
 179
-</footer>
+</div>
 180
  
 181
-</body>
+<div class="contact">
 182
+<span>📍 Paris, France</span>
+183
+<span>📧 votre.email@domaine.com</span>
+184
+<span>📞 +33 X XX XX XX XX</span>
+185
+<span>🔗 LinkedIn</span>
+186
+</div>
+187
+ 
+188
+</div>
+189
+ 
+190
+</div>
+191
+ 
+192
+</header>
+193
+ 
+194
+<div class="container main">
+195
+ 
+196
+<aside>
+197
+ 
+198
+<div class="card">
+199
+ 
+200
+<h2>Compétences</h2>
+201
+ 
+202
+<span class="skill">IT Operations</span>
+203
+<span class="skill">Infrastructure</span>
+204
+<span class="skill">Cisco</span>
+205
+<span class="skill">Nokia</span>
+206
+<span class="skill">Azure</span>
+207
+<span class="skill">Cloud</span>
+208
+<span class="skill">Cybersecurity</span>
+209
+<span class="skill">WAN/LAN</span>
+210
+<span class="skill">Datacenter</span>
+211
+<span class="skill">Leadership</span>
+212
+<span class="skill">Budget</span>
+213
+<span class="skill">Project Management</span>
+214
+ 
+215
+</div>
+216
+ 
+217
+<div class="card">
+218
+ 
+219
+<h2>Langues</h2>
+220
+ 
+221
+<p>🇫🇷 Français : Natif</p>
+222
+<p>🇬🇧 Anglais : Professionnel</p>
+223
+ 
+224
+</div>
+225
+ 
+226
+<div class="card">
+227
+ 
+228
+<h2>Certifications</h2>
+229
+ 
+230
+<ul>
+231
+<li>Azure</li>
+232
+<li>Réseaux IP/MPLS</li>
+233
+<li>Infrastructure Critique</li>
+234
+</ul>
+235
+ 
+236
+</div>
+237
+ 
+238
+</aside>
+239
+ 
+240
+<section>
+241
+ 
+242
+<div class="card">
+243
+ 
+244
+<h2>Profil</h2>
+245
+ 
+246
+<p>
+247
+Responsable Infrastructure et Réseaux expérimenté avec plus de
+248
+20 ans d'expérience dans la conception, l'exploitation et la
+249
+transformation d'infrastructures critiques. Expertise reconnue
+250
+dans les réseaux, les télécommunications, les datacenters,
+251
+le cloud et le pilotage d'équipes techniques multidisciplinaires.
+252
+</p>
+253
+ 
+254
+</div>
+255
+ 
+256
+<div class="card">
+257
+ 
+258
+<h2>Expérience Professionnelle</h2>
+259
+ 
+260
+<div class="experience">
+261
+ 
+262
+<h3>Responsable Infrastructure & Réseaux</h3>
+263
+ 
+264
+<div class="company">
+265
+Entreprise actuelle
+266
+</div>
+267
+ 
+268
+<ul>
+269
+<li>Pilotage des infrastructures critiques.</li>
+270
+<li>Management d'équipes techniques.</li>
+271
+<li>Gestion des fournisseurs et prestataires.</li>
+272
+<li>Transformation et modernisation des réseaux.</li>
+273
+<li>Garantie de la disponibilité des services.</li>
+274
+</ul>
+275
+ 
+276
+</div>
+277
+ 
+278
+</div>
+279
+ 
+280
+<div class="card">
+281
+ 
+282
+<h2>Formation</h2>
+283
+ 
+284
+<p>
+285
+Bac +5 Sciences / Biochimie
+286
+</p>
+287
+ 
+288
+</div>
+289
+ 
+290
+<div class="card">
+291
+ 
+292
+<h2>Objectif Professionnel</h2>
+293
+ 
+294
+<p>
+295
+Recherche d'opportunités en tant que Infrastructure Manager,
+296
+Network Manager, IT Operations Manager ou Asset Infrastructure
+297
+Design Manager en France, Suisse ou Arabie Saoudite.
+298
+</p>
+299
+ 
+300
+votre.email@domaine.com
+301
+Me contacter
+302
+</a>
+303
+ 
+304
+</div>
+305
+ 
+306
+</section>
+307
+ 
+308
+</div>
+309
+ 
+310
+<footer>
+311
+© 2026 Serge PENALVA
+312
+</footer>
+313
+ 
+314
+</body>
+315
 </html>
