@@ -1,142 +1,545 @@
-<br aria-hidden="true">
-<section>
-2
-<div>
-3
-<p>
-4
-<ul>
-  <body>
-2
- 
-3
-<header>
-4
-</header>
-5
- 
-6
-<main>
-7
- 
-8
-<aside>
-9
-</aside>
-10
- 
-11
-<section>
-12
-</section>
-13
- 
-14
-</main>
-15
- 
-16
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Serge Penalva - Senior Infrastructure & Asset Project Manager | Network & Telco | Large-Scale Infrastructure Programs">
+  <title>Serge Penalva | Senior Infrastructure & Asset Project Manager</title>
+  <style>
+    :root {
+      --navy: #10233f;
+      --blue: #1d5d8f;
+      --light: #f4f7fa;
+      --text: #263442;
+      --muted: #637282;
+      --line: #dbe2e8;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: #e9eef3;
+      line-height: 1.55;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 1180px;
+      margin: 30px auto;
+      background: var(--white);
+      box-shadow: 0 10px 35px rgba(16,35,63,.12);
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      min-height: 100vh;
+    }
+
+    aside {
+      background: var(--navy);
+      color: white;
+      padding: 34px 28px;
+    }
+
+    .photo-placeholder {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 25px;
+      border: 3px solid rgba(255,255,255,.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 38px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    aside h2 {
+      font-size: 14px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin: 30px 0 13px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255,255,255,.25);
+    }
+
+    aside p, aside li {
+      font-size: 13px;
+      color: #e5edf5;
+    }
+
+    aside ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    aside li { margin-bottom: 6px; }
+
+    main { padding: 42px 48px; }
+
+    header {
+      border-bottom: 3px solid var(--blue);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: 36px;
+      line-height: 1.1;
+      margin: 0 0 8px;
+      letter-spacing: .5px;
+    }
+
+    .title {
+      color: var(--blue);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    section { margin-bottom: 30px; }
+
+    h2.section-title {
+      color: var(--navy);
+      font-size: 19px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+
+    .summary {
+      font-size: 15px;
+      color: #354454;
+    }
+
+    .job {
+      margin-bottom: 25px;
+      padding-left: 18px;
+      border-left: 3px solid #dce7f0;
+    }
+
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: baseline;
+    }
+
+    .job h3 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--navy);
+    }
+
+    .company {
+      font-weight: 700;
+      color: var(--blue);
+      margin: 3px 0 8px;
+      font-size: 14px;
+    }
+
+    .date {
+      white-space: nowrap;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .job p {
+      margin: 5px 0 8px;
+      font-size: 13.5px;
+    }
+
+    .job ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+
+    .job li {
+      margin-bottom: 5px;
+      font-size: 13.5px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .skill-card {
+      background: var(--light);
+      padding: 16px;
+      border-radius: 6px;
+    }
+
+    .skill-card h3 {
+      color: var(--navy);
+      font-size: 14px;
+      margin: 0 0 8px;
+    }
+
+    .skill-card p {
+      margin: 0;
+      font-size: 12.5px;
+      color: #4b5b6a;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+    }
+
+    .item {
+      margin-bottom: 13px;
+      font-size: 13.5px;
+    }
+
+    .item strong { color: var(--navy); }
+
+    .download {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      padding: 10px 17px;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    .download:hover {
+      text-decoration: none;
+      opacity: .9;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 850px) {
+      .page { margin: 0; grid-template-columns: 1fr; }
+      aside { padding: 28px; }
+      main { padding: 30px 25px; }
+      .skills-grid, .two-col { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: white; }
+      .page { margin: 0; box-shadow: none; }
+      .download { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <aside>
+      <div class="photo-placeholder">SP</div>
+
+      <h2>Contact</h2>
+      <p>+33 6 60 13 93 79</p>
+      <p><a href="mailto:strigodet@gmail.com" style="color:white;">strigodet@gmail.com</a></p>
+      <p>Mobile Worldwide</p>
+      <p>EU citizen</p>
+      <p>Notice period: 3 months</p>
+
+      <h2>Core Skills</h2>
+      <ul>
+        <li>Infrastructure architecture & design</li>
+        <li>Technology roadmaps</li>
+        <li>Infrastructure lifecycle management</li>
+        <li>Large-scale infrastructure deployment</li>
+        <li>Network & telecommunications infrastructure</li>
+        <li>Infrastructure governance & standards</li>
+        <li>Service continuity & disaster recovery</li>
+        <li>Infrastructure program management</li>
+        <li>Project portfolio management</li>
+        <li>Budget & financial management</li>
+        <li>Risk & dependency management</li>
+        <li>Vendor & contract management</li>
+        <li>RFI / RFP / RFQ</li>
+        <li>Strategic steering committees</li>
+      </ul>
+
+      <h2>Languages</h2>
+      <p>French — Mother tongue</p>
+      <p>English — Advanced (C1)</p>
+      <p>Spanish — Upper intermediate (B2)</p>
+      <p>Portuguese — Independent (B1)</p>
+      <p>Italian — Elementary (A2)</p>
+      <p>German — Elementary (A2)</p>
+      <p>Russian — Beginner (A1)</p>
+      <p>Arabic — Beginner (A1.2)</p>
+
+      <h2>Technologies</h2>
+      <p>LAN / WAN / MPLS / Wi-Fi</p>
+      <p>LTE / IoT</p>
+      <p>Network & security architecture</p>
+      <p>Firewalls / IAM</p>
+      <p>Cloud infrastructure & connectivity</p>
+      <p>Azure / Microsoft 365 / Intune</p>
+      <p>VMware</p>
+      <p>Linux / Unix / Windows</p>
+      <p>Active Directory / Entra ID / DNS</p>
+      <p>Terraform</p>
+      <p>IEC 62443 / IEC 104</p>
+      <p>ITIL</p>
+    </aside>
+
+    <main>
+      <header>
+        <h1>SERGE PENALVA</h1>
+        <div class="title">SENIOR INFRASTRUCTURE & ASSET PROJECT MANAGER</div>
+        <div class="tagline">Infrastructure Design | Network & Telco | Large-Scale Infrastructure Programs</div>
+        <a class="download" href="CV_S_PENALVA_English.pdf" target="_blank">Download CV (PDF)</a>
+      </header>
+
+      <section>
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="summary">
+          Senior Infrastructure & Project Manager with 25+ years of experience delivering complex
+          infrastructure, network and telecommunications programs across large-scale, multi-site
+          and critical environments.
+        </p>
+        <p class="summary">
+          Proven track record in infrastructure investment planning, technical design, large-scale
+          deployment, project portfolio management, budget control, risk management, vendor
+          management and executive governance.
+        </p>
+        <p class="summary">
+          Currently managing a Telecom & OT Cyber investment roadmap of approximately €16M per year
+          at EDF, coordinating 19 local business and technical stakeholders across nuclear sites.
+          Previously led a €12M network transformation program covering 90 sites across multiple
+          territories, managing 5 project managers and the full project lifecycle from scoping and
+          planning to deployment and governance.
+        </p>
+        <p class="summary">
+          Earlier experience includes the design of a WAN infrastructure covering 2,200 sites within
+          a €500M telecommunications tender, as well as network operations across 200+ sites and
+          data centre network and security architecture.
+        </p>
+        <p class="summary">
+          Strong ability to translate business and operational requirements into scalable
+          infrastructure solutions and coordinate engineering, project, operations, suppliers and
+          executive stakeholders. International experience across Europe, EMEA & Australia.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Professional Background</h2>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>IT PORTFOLIO MANAGER</h3><span class="date">07/2026 – Now</span>
+          </div>
+          <div class="company">EDF DPN (Nuclear Generation Division) — Saint-Denis, France</div>
+          <p>Management of telecommunication and IT projects supporting the nuclear generation business.</p>
+          <ul>
+            <li>Management of a multi-project portfolio delivered by project managers within EDF's internal operator.</li>
+            <li>Co-development of the Telecom and OT Cyber multi-year investment plan, approximately €16M/year.</li>
+            <li>Development of the telecom roadmap and multi-year investment view for management.</li>
+            <li>Coordination of 19 local business/technical stakeholders across nuclear sites.</li>
+            <li>Coordination of project managers on schedules, strategies and priorities.</li>
+            <li>Preparation of recommendations, risk alerts and management reporting.</li>
+            <li>Identification of IoT use cases across the estate (annual RUN budget of €1M).</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>IT PORTFOLIO MANAGER – TELCO & NETWORK PROJECTS</h3><span class="date">02/2023 – 06/2026</span>
+          </div>
+          <div class="company">EDF SEI / IT Department — Puteaux, France</div>
+          <p>Managed tertiary and industrial telecom projects on behalf of non-interconnected zones to the power grid.</p>
+          <ul>
+            <li>Led migration to a new IT network across 90 sites in Corsica, French Guiana, Réunion and the French Caribbean. Project budget: €12M.</li>
+            <li>Managed 5 project managers across different territories.</li>
+            <li>Led project scoping, resource management, planning, financial trajectory and governance.</li>
+            <li>Managed risks and monitored budgets.</li>
+            <li>Provided executive reporting and led strategic steering committees.</li>
+            <li>Delivered deployments on schedule and reduced deployment lead times for remote sites.</li>
+            <li>Identified synergies with related projects, including SD-WAN initiatives, and optimized costs.</li>
+            <li>Led decommissioning of legacy copper access services; all lines migrated ahead of deadlines.</li>
+            <li>Led migration of servers and remote metering workstations.</li>
+            <li>Improved contractual management of MPLS service and RMA processing.</li>
+            <li>Prepared an RFP for contract renewal.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>TECHNICAL PROJECT MANAGER & CLOUD ADMINISTRATOR</h3><span class="date">11/2019 – 01/2023</span>
+          </div>
+          <div class="company">EDF Group IT / Workplace — Nanterre, France</div>
+          <p>Project management and operations for Microsoft cloud and security solutions.</p>
+          <ul>
+            <li>Led the design and deployment of Microsoft Azure Information Protection (AIP) for 100,000+ users.</li>
+            <li>Led change management and user adoption activities.</li>
+            <li>Coordinated technical and business stakeholders throughout the deployment.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>CROSS-FUNCTIONAL IT COORDINATOR</h3><span class="date">02/2016 – 10/2019</span>
+          </div>
+          <div class="company">EDF Group IT / IT Department — St Denis, France</div>
+          <ul>
+            <li>Conducted technical and economic studies.</li>
+            <li>Evaluated new telecommunications solutions and contributed to technology selection.</li>
+            <li>Managed consultants conducting an LTE/4G study for nuclear-site requirements.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>PROJECT MANAGER</h3><span class="date">04/2014 – 01/2016</span>
+          </div>
+          <div class="company">ENEDIS (EDF subsidiary) — Nanterre, France</div>
+          <ul>
+            <li>Led a pilot involving 2,000 smart meters.</li>
+            <li>Assessed PLC protocol robustness and mitigated future deployment risks.</li>
+            <li>Provided technical support to the Smart Grid programme.</li>
+            <li>Led teams conducting PLC tests on the low-voltage network.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>NETWORK ENGINEER</h3><span class="date">11/2012 – 08/2013</span>
+          </div>
+          <div class="company">Geraldton Datacentre — Geraldton, Australia</div>
+          <ul>
+            <li>Managed deployment of the public Wi-Fi network for the city of Geraldton.</li>
+            <li>Designed the network and security architecture of a data centre.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>NETWORK OPERATIONS MANAGER</h3><span class="date">05/2009 – 07/2013</span>
+          </div>
+          <div class="company">EDF Group IT — Toulouse, France</div>
+          <ul>
+            <li>Managed IT network operations across more than 200 sites, including 3 nuclear power plants.</li>
+            <li>Directly managed a team of 5 network administrators.</li>
+            <li>Oversaw IT operations and ensured operational availability of network infrastructure.</li>
+            <li>Coordinated technical activities across a multi-site environment.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>IT SOLUTION ARCHITECT</h3><span class="date">06/2006 – 04/2009</span>
+          </div>
+          <div class="company">EDF Group IT — Nanterre, France</div>
+          <ul>
+            <li>Technical lead for public telecommunications procurement.</li>
+            <li>Led WAN network design covering 2,200 sites within a €500M tender.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>BID MANAGER</h3><span class="date">03/2006 – 06/2006</span>
+          </div>
+          <div class="company">Alcatel-Lucent — Massy-Palaiseau, France</div>
+          <ul>
+            <li>Managed RFP/RFQ/RFI responses for international telecom operators covering multi-service software solutions.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>NETWORK ENGINEER – TECHNICAL CONSULTANT</h3><span class="date">07/2000 – 03/2006</span>
+          </div>
+          <div class="company">BT Global Services — Puteaux, France</div>
+          <ul>
+            <li>Provided technical support for Nokia 2G/3G network infrastructure.</li>
+            <li>Delivered technical training and pre-sales/post-sales support for network vendors across EMEA.</li>
+            <li>Provided technical pre-sales support for Lucent in Poland and Germany.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>NETWORK ENGINEER</h3><span class="date">05/1999 – 06/2000</span>
+          </div>
+          <div class="company">ALTEN — Boulogne-Billancourt, France</div>
+          <ul>
+            <li>Technical pre-sales for high-speed ATM networking technology.</li>
+            <li>Technical support for France Telecom leased-line services.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Infrastructure</h3>
+            <p>Architecture & design, technology roadmaps, lifecycle management, large-scale deployment, governance, continuity & disaster recovery.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Program & Project Management</h3>
+            <p>Portfolio management, scoping, planning, resources, budgets, risks, dependencies, change management, executive reporting.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Commercial & Stakeholders</h3>
+            <p>Vendor and contract management, RFI/RFP/RFQ, procurement, tenders, supplier performance and multi-stakeholder coordination.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="two-col">
+        <div>
+          <h2 class="section-title">Education</h2>
+          <div class="item"><strong>Euromaster Degree in Computer & Telecom</strong><br>1998–99 — CITCOM (France Télécom MultiMedia group), Amiens</div>
+          <div class="item"><strong>Master’s Degree in Food Technology</strong><br>1996–97 — University of Artois, France</div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Certifications</h2>
+          <div class="item">CISA — Certified Information System Auditor</div>
+          <div class="item">GSEC — GIAC Security Essentials</div>
+          <div class="item">Prince2 Foundation</div>
+          <div class="item">Microsoft Azure AZ-104</div>
+          <div class="item">Terraform Associate — in progress</div>
+          <div class="item">KCNA (Kubernetes) — in progress</div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Entrepreneurial Experience</h2>
+        <div class="item"><strong>Property Investment & Asset Management</strong><br>
+          Own and manage a real-estate portfolio generating approximately €90K in annual rental revenue.
+        </div>
+      </section>
+
+      <footer>
+        References available upon request · Serge Penalva
+      </footer>
+    </main>
+  </div>
 </body>
-17
-  header class="hero">
-2
- 
-3
-<div class="hero-content">
-4
- 
-5
-photo.jpg
-6
- 
-7
-<div>
-8
-<h1>Serge PENALVA</h1>
-9
- 
-10
-<h2>
-11
-Senior Infrastructure & Asset Project Manager
-12
-</h2>
-13
- 
-14
-<p>
-15
-Infrastructure Design | Network | Telco |
-16
-Large-Scale Infrastructure
-  <section class="card">
-2
- 
-3
-<h3>Professional Summary</h3>
-4
- 
-5
-<p>
-6
-Senior Infrastructure & Project Manager with
-7
-<strong>25+ years of experience</strong>
-8
-leading network, telecommunications and
-9
-critical infrastructure programs.
-10
-</p>
-11
- 
-12
-<div class="kpi">
-13
- 
-14
-<div>
-15
-<span>€16M</span>
-16
-Investment Portfolio
-17
-</div>
-18
- 
-19
-<div>
-20
-<span>90</span>
-21
-Sites Migrated
-22
-</div>
-23
- 
-24
-<div>
-25
-<span>2200</span>
-26
-Sites Designed
-27
-</div>
-28
- 
-29
-<div>
-30
-<span>€500M</span>
-31
-Telecom Tender
-32
-</div>
-33
- 
-34
-</div>
-35
- 
-36
-</section>
+</html>
